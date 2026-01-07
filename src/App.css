@@ -1,0 +1,75 @@
+.App {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  font-family: "Kanit", sans-serif;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.movie-list-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.movie-list-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.movie-list-item {
+  width: 100%;
+  max-width: 600px; 
+  min-height: 250px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 40px 0px #917c7c40;
+  display: flex;
+  align-items: flex-start;
+  padding: 20px;
+  margin-bottom: 30px;
+  gap: 19px;
+  box-sizing: border-box;
+}
+
+.movie-list-item-img {
+  width: 102px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.movie-list-item-details {
+  flex: 1;
+  min-width: 0;
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #333;
+}
+
+.movie-list-item-details p {
+  margin: 4px 0;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.movie-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+  align-items: center;
+}
+
+.genre-tag {
+  background: #eaac99;
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+}
